@@ -1,0 +1,13 @@
+# Y&A DEVSTUDIO
+
+> A two-person web studio specializing in frontend design and backend development.
+
+Services: web design, development and e-commerce storefronts.
+
+## Pages
+- [Home](https://yadevstudio.pages.dev/): services, selected projects, about, process and contact
+- [Projects](https://yadevstudio.pages.dev/projects): Sahara Stitch (e-commerce) and demo builds labelled "Demo"
+
+## Contact
+- Email: hello.yadevstudio@gmail.com
+- WhatsApp: https://wa.me/21629686207
